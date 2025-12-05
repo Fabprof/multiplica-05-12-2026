@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="{YU/q^%%|?t3utE(-r%q" x="0" y="0"><statement name="HANDLER"><block type="controls_if" id="T]oTkH)G={j95Ozs#Q#X"><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="ESU[ZULs*VWR]nZ`D2.W"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="o#JIX}ty-`e-ESIa?|rG"><field name="OP">LT</field><value name="A"><shadow type="math_number" id="F9$8i_tsiW~wJYWn4jI@"><field name="NUM">0</field></shadow><block type="device_get_light_level" id="%,Do4_8M8*kz|)kzt~b2"></block></value><value name="B"><shadow type="math_number" id=":s~@a305q?+.dE?lEZ7k"><field name="NUM">70</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="18Vj(_)$TCp-8d^c1bxE"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field></block></statement><statement name="ELSE"><block type="device_clear_display" id="fG_ruKu?K!PV({K{~Z?b"></block></statement></block></statement></block></xml>
